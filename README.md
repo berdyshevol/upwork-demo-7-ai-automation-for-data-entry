@@ -1,5 +1,10 @@
 # CaseScraper Demo
 
+## Live demo
+
+https://upwork-demo-7-ai-automation-for-data-entry-9nrlax2rc.vercel.app
+
+
 A self-contained Next.js prototype that demonstrates a cloud workflow which:
 
 1. Logs into a public-records portal (username + password)
